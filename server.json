@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CSOAI-ORG/eudi-wallet-mcp",
-  "version": "1.0.3",
-  "description": "EUDI Wallet MCP — EU Digital Identity Wallet under eIDAS 2.0 for AI agent authentication via",
+  "version": "2.0.0",
+  "description": "Cryptographic EUDI Wallet MCP (eIDAS 2.0 / ARF v1.7): Ed25519 JCS proofs, RFC 9901 SD-JWT selective disclosure, W3C Bitstring Status List, and SCITT Measurement Capsules.",
   "repository": {
     "url": "https://github.com/CSOAI-ORG/eudi-wallet-mcp",
     "source": "github"
@@ -11,17 +11,11 @@
     {
       "registryType": "pypi",
       "identifier": "eudi-wallet-mcp",
-      "version": "1.0.3",
+      "version": "2.0.0",
       "runtimeHint": "python",
       "transport": {
         "type": "stdio"
       }
-    }
-  ],
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://api.meok.ai/v1/a2a/eudi-wallet"
     }
   ]
 }
