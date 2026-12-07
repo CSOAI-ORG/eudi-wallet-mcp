@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/eudi-wallet-mcp -->
-[![MCP Scorecard: 88/100](https://img.shields.io/badge/proofof.ai-88%2F100-5b21b6)](https://proofof.ai/scorecard/eudi-wallet-mcp.html)
 
 # Eudi Wallet MCP
 mcp-name: io.github.CSOAI-ORG/eudi-wallet-mcp
@@ -82,7 +81,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 > Verify any signed report at <https://meok.ai/verify>.
 
 <!-- BUY-LADDER:END -->
-
 
 ## Configuration
 
